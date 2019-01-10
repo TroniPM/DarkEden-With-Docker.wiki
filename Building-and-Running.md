@@ -18,7 +18,7 @@ After, build the image giving your name (i used 'dk'):
 $ docker build -t dk . 
 ```
 
-**After, you can create the container (remember change to your name). This command will open the ports in HOST SO randomly:
+**After, you can create the container (remember change to your name). This command will open the ports in HOST SO randomly. If you run this command, you will have to change the client conf ports to match the new ports:
 ```sh
 CONTAINER=`sudo docker run -d -P -e "MYSQL_ROOT_PASSWORD=123" dk`
 ```
@@ -32,12 +32,12 @@ Now, just open your container:
 $ docker exec -it ${CONTAINER} /bin/bash
 ```
 
-Inside your container, run the setup bash file located in /:
+Inside your container, run the setup bash file located in /. Remember to enter a host public ip address, or your players won't be able to access the server:
 ```sh
-./setup.sh
+./setup.sh xxx.xxx.xxx.xxx
 ```
 
-Now, you are good to go. Just start your server:
+Now, you are good to go. Just start the server:
 ```sh
 ./start
 ```
