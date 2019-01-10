@@ -18,7 +18,7 @@ After, build the image giving your name (i used 'dk'):
 $ docker build -t dk . 
 ```
 
-**After, you can create the container (remember change to your name). This command will open the ports in HOST SO randomly (replace ```/home/pmateus/DarkEden-With-Docker/data/``` with your ```data``` path):
+**After, you can create the container (remember change to your name). This command will open the ports in HOST SO randomly:
 ```sh
 CONTAINER=`sudo docker run -d -P -e "MYSQL_ROOT_PASSWORD=123" dk`
 ```
